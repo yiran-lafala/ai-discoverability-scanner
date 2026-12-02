@@ -1,0 +1,154 @@
+{
+  "target_url": "https://chubbiesshorts.com",
+  "scanned_url": "https://www.chubbiesshorts.com/products/mens-santa-claus-shorts-ol-st-nicks",
+  "store_host": "www.chubbiesshorts.com",
+  "scanned_at": "2026-12-01T08:07:16+00:00",
+  "vertical": "home",
+  "total_score": 77.5,
+  "grade": "C",
+  "categories": [
+    {
+      "key": "structured",
+      "label": "Structured data (JSON-LD)",
+      "score": 35,
+      "max_score": 40,
+      "pct": 87.5,
+      "signals": [
+        "Found 2 Product entity/entities across 4 JSON-LD script block(s).",
+        "Fields present: description, aggregateRating, sku / productID, offers.price, offers.availability, name, image, offers.priceCurrency, brand"
+      ],
+      "findings": [
+        {
+          "priority": "P2",
+          "category": "structured",
+          "title": "JSON-LD missing: review",
+          "detail": "Recommended Product field is absent or unparseable.",
+          "fix": "Expose individual Review objects; review text is high-value training and answer material.",
+          "impact": 1
+        },
+        {
+          "priority": "P1",
+          "category": "structured",
+          "title": "JSON-LD missing: gtin or mpn global identifier",
+          "detail": "Recommended Product field is absent or unparseable.",
+          "fix": "Add at least one global identifier: gtin13/gtin14/gtin12/gtin8 or 'mpn'. AI agents and Google Merchant use these to resolve products across sites.",
+          "impact": 5
+        }
+      ]
+    },
+    {
+      "key": "specs",
+      "label": "Specification richness",
+      "score": 12.5,
+      "max_score": 25,
+      "pct": 50.0,
+      "signals": [
+        "✓ Materials & composition: matched 'material'",
+        "✓ Dimensions & size: matched 'length'",
+        "✗ Weight: no extractable signal",
+        "✗ Ingredients / formula / volume: no extractable signal",
+        "✗ Certifications & compliance: no extractable signal",
+        "✓ Care & usage instructions: matched 'care'",
+        "✓ Structured spec container present (table/dl/spec section).",
+        "✓ Substantial on-page text (2016 words).",
+        "! 16 marketing adjectives outweigh concrete specs (-2).",
+        "Summary: 3/6 spec groups, 16 fluff words, 2016 words."
+      ],
+      "findings": [
+        {
+          "priority": "P2",
+          "category": "specs",
+          "title": "Specification groups missing",
+          "detail": "Missing: Weight; Ingredients / formula / volume; Certifications & compliance",
+          "fix": "Add labeled rows for the missing facts to the specifications table.",
+          "impact": 6
+        }
+      ]
+    },
+    {
+      "key": "crawlers",
+      "label": "AI crawler accessibility",
+      "score": 25,
+      "max_score": 25,
+      "pct": 100.0,
+      "signals": [
+        "GPTBot: allowed",
+        "OAI-SearchBot: allowed",
+        "ChatGPT-User: allowed",
+        "PerplexityBot: allowed",
+        "ClaudeBot: allowed",
+        "Claude-Web: allowed",
+        "Google-Extended: allowed",
+        "Applebot-Extended: allowed",
+        "CCBot: allowed",
+        "Amazonbot: allowed",
+        "Bytespider: allowed"
+      ],
+      "findings": []
+    },
+    {
+      "key": "brand",
+      "label": "Brand consistency",
+      "score": 5.0,
+      "max_score": 10,
+      "pct": 50.0,
+      "signals": [
+        "✗ og:site_name meta tag is missing.",
+        "✓ JSON-LD brand aligns with domain name (+2).",
+        "✓ Product name is reflected in the page title (+3)."
+      ],
+      "findings": [
+        {
+          "priority": "P3",
+          "category": "brand",
+          "title": "Naming signal mismatch",
+          "detail": "✗ og:site_name meta tag is missing.",
+          "fix": "Align the name across title, og:site_name, JSON-LD brand and domain; use one canonical spelling everywhere.",
+          "impact": 0
+        }
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "priority": "P1",
+      "category": "structured",
+      "title": "JSON-LD missing: gtin or mpn global identifier",
+      "detail": "Recommended Product field is absent or unparseable.",
+      "fix": "Add at least one global identifier: gtin13/gtin14/gtin12/gtin8 or 'mpn'. AI agents and Google Merchant use these to resolve products across sites.",
+      "impact": 5
+    },
+    {
+      "priority": "P2",
+      "category": "specs",
+      "title": "Specification groups missing",
+      "detail": "Missing: Weight; Ingredients / formula / volume; Certifications & compliance",
+      "fix": "Add labeled rows for the missing facts to the specifications table.",
+      "impact": 6
+    },
+    {
+      "priority": "P2",
+      "category": "structured",
+      "title": "JSON-LD missing: review",
+      "detail": "Recommended Product field is absent or unparseable.",
+      "fix": "Expose individual Review objects; review text is high-value training and answer material.",
+      "impact": 1
+    },
+    {
+      "priority": "P3",
+      "category": "brand",
+      "title": "Naming signal mismatch",
+      "detail": "✗ og:site_name meta tag is missing.",
+      "fix": "Align the name across title, og:site_name, JSON-LD brand and domain; use one canonical spelling everywhere.",
+      "impact": 0
+    }
+  ],
+  "benchmark": {
+    "category": "home",
+    "sample_size": 9,
+    "avg_total": 65.7,
+    "rank_pct": 78.0
+  },
+  "llm_used": false,
+  "errors": []
+}

@@ -1,0 +1,201 @@
+{
+  "target_url": "https://tentree.com",
+  "scanned_url": "https://www.tentree.com/products/baby-eco-hero",
+  "store_host": "www.tentree.com",
+  "scanned_at": "2026-12-01T08:07:19+00:00",
+  "vertical": "home",
+  "total_score": 70.5,
+  "grade": "C",
+  "categories": [
+    {
+      "key": "structured",
+      "label": "Structured data (JSON-LD)",
+      "score": 35,
+      "max_score": 40,
+      "pct": 87.5,
+      "signals": [
+        "Found 1 Product entity/entities across 1 JSON-LD script block(s).",
+        "Fields present: gtin or mpn global identifier, description, offers.price, offers.availability, name, image, offers.priceCurrency, brand"
+      ],
+      "findings": [
+        {
+          "priority": "P2",
+          "category": "structured",
+          "title": "JSON-LD missing: review",
+          "detail": "Recommended Product field is absent or unparseable.",
+          "fix": "Expose individual Review objects; review text is high-value training and answer material.",
+          "impact": 1
+        },
+        {
+          "priority": "P2",
+          "category": "structured",
+          "title": "JSON-LD missing: sku / productID",
+          "detail": "Recommended Product field is absent or unparseable.",
+          "fix": "Expose the internal SKU via the 'sku' field in JSON-LD.",
+          "impact": 4
+        },
+        {
+          "priority": "P2",
+          "category": "structured",
+          "title": "JSON-LD missing: aggregateRating",
+          "detail": "Recommended Product field is absent or unparseable.",
+          "fix": "Expose aggregateRating with ratingValue and reviewCount so answer engines can cite your rating.",
+          "impact": 1
+        },
+        {
+          "priority": "P2",
+          "category": "structured",
+          "title": "Malformed JSON-LD value",
+          "detail": "offers.availability should be a full schema.org URL such as https://schema.org/InStock",
+          "fix": "Correct the value in the product template so it matches the schema.org type.",
+          "impact": 0
+        }
+      ]
+    },
+    {
+      "key": "specs",
+      "label": "Specification richness",
+      "score": 7.5,
+      "max_score": 25,
+      "pct": 30.0,
+      "signals": [
+        "✓ Materials & composition: matched 'Materials'",
+        "✗ Dimensions & size: no extractable signal",
+        "✗ Weight: no extractable signal",
+        "✗ Ingredients / formula / volume: no extractable signal",
+        "✗ Certifications & compliance: no extractable signal",
+        "✗ Care & usage instructions: no extractable signal",
+        "✓ Structured spec container present (table/dl/spec section).",
+        "✓ Substantial on-page text (607 words).",
+        "Summary: 1/6 spec groups, 0 fluff words, 607 words."
+      ],
+      "findings": [
+        {
+          "priority": "P1",
+          "category": "specs",
+          "title": "Thin, unextractable product facts",
+          "detail": "Only 1 of 6 hard-spec groups could be extracted. Answer engines cannot quote dimensions or materials they cannot see.",
+          "fix": "Add a 'Specifications' section (a simple table or definition list) with every fact you have: material %, dimensions in cm/in, weight, volume, certifications, care rules.",
+          "impact": 10
+        }
+      ]
+    },
+    {
+      "key": "crawlers",
+      "label": "AI crawler accessibility",
+      "score": 25,
+      "max_score": 25,
+      "pct": 100.0,
+      "signals": [
+        "GPTBot: allowed",
+        "OAI-SearchBot: allowed",
+        "ChatGPT-User: allowed",
+        "PerplexityBot: allowed",
+        "ClaudeBot: allowed",
+        "Claude-Web: allowed",
+        "Google-Extended: allowed",
+        "Applebot-Extended: allowed",
+        "CCBot: allowed",
+        "Amazonbot: allowed",
+        "Bytespider: allowed"
+      ],
+      "findings": []
+    },
+    {
+      "key": "brand",
+      "label": "Brand consistency",
+      "score": 3.0,
+      "max_score": 10,
+      "pct": 30.0,
+      "signals": [
+        "✗ og:site_name meta tag is missing.",
+        "✗ JSON-LD brand does not align with domain name.",
+        "✓ Product name is reflected in the page title (+3)."
+      ],
+      "findings": [
+        {
+          "priority": "P3",
+          "category": "brand",
+          "title": "Naming signal mismatch",
+          "detail": "✗ og:site_name meta tag is missing.",
+          "fix": "Align the name across title, og:site_name, JSON-LD brand and domain; use one canonical spelling everywhere.",
+          "impact": 0
+        },
+        {
+          "priority": "P3",
+          "category": "brand",
+          "title": "Naming signal mismatch",
+          "detail": "✗ JSON-LD brand does not align with domain name.",
+          "fix": "Align the name across title, og:site_name, JSON-LD brand and domain; use one canonical spelling everywhere.",
+          "impact": 0
+        }
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "priority": "P1",
+      "category": "specs",
+      "title": "Thin, unextractable product facts",
+      "detail": "Only 1 of 6 hard-spec groups could be extracted. Answer engines cannot quote dimensions or materials they cannot see.",
+      "fix": "Add a 'Specifications' section (a simple table or definition list) with every fact you have: material %, dimensions in cm/in, weight, volume, certifications, care rules.",
+      "impact": 10
+    },
+    {
+      "priority": "P2",
+      "category": "structured",
+      "title": "JSON-LD missing: sku / productID",
+      "detail": "Recommended Product field is absent or unparseable.",
+      "fix": "Expose the internal SKU via the 'sku' field in JSON-LD.",
+      "impact": 4
+    },
+    {
+      "priority": "P2",
+      "category": "structured",
+      "title": "JSON-LD missing: review",
+      "detail": "Recommended Product field is absent or unparseable.",
+      "fix": "Expose individual Review objects; review text is high-value training and answer material.",
+      "impact": 1
+    },
+    {
+      "priority": "P2",
+      "category": "structured",
+      "title": "JSON-LD missing: aggregateRating",
+      "detail": "Recommended Product field is absent or unparseable.",
+      "fix": "Expose aggregateRating with ratingValue and reviewCount so answer engines can cite your rating.",
+      "impact": 1
+    },
+    {
+      "priority": "P2",
+      "category": "structured",
+      "title": "Malformed JSON-LD value",
+      "detail": "offers.availability should be a full schema.org URL such as https://schema.org/InStock",
+      "fix": "Correct the value in the product template so it matches the schema.org type.",
+      "impact": 0
+    },
+    {
+      "priority": "P3",
+      "category": "brand",
+      "title": "Naming signal mismatch",
+      "detail": "✗ og:site_name meta tag is missing.",
+      "fix": "Align the name across title, og:site_name, JSON-LD brand and domain; use one canonical spelling everywhere.",
+      "impact": 0
+    },
+    {
+      "priority": "P3",
+      "category": "brand",
+      "title": "Naming signal mismatch",
+      "detail": "✗ JSON-LD brand does not align with domain name.",
+      "fix": "Align the name across title, og:site_name, JSON-LD brand and domain; use one canonical spelling everywhere.",
+      "impact": 0
+    }
+  ],
+  "benchmark": {
+    "category": "home",
+    "sample_size": 10,
+    "avg_total": 66.2,
+    "rank_pct": 60.0
+  },
+  "llm_used": false,
+  "errors": []
+}
